@@ -50,6 +50,8 @@ namespace advent
      * @param path input file name
      * @returns a vector of 64-bit ids parsed from file in @c path
      * @throws runtime error if file stream contains error
+     *
+     * @note See @c `readIds(std::istream&)` for token parsing rules and stream error conditions
      */
     std::vector<std::int64_t> readIdsFromFile(const std::string &path)
     {
